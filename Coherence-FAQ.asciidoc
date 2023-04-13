@@ -4,7 +4,7 @@
 
 === Question: Not able to start/join a cluster using the default multicast networking?
 
-For example, if you are trying to start a cluster on a dev machine when connected to Oracle VPN.
+For example, if you are trying to start a cluster on a dev machine when connected to a VPN.
 
 *Answer*:
 Start coherence using the following system properties:
