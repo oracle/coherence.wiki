@@ -22,22 +22,13 @@ Start coherence using the following system properties:
 === Question: I’m getting IllegalAccessExceptions when running with JDK 17 (or newer)?
 
 *Answer*:
-At the moment, the following JVM options must be included to resolve this issue:
+Please see: https://docs.oracle.com/en/middleware/standalone/coherence/14.1.1.2206/develop-applications/introduction-coherence.html#GUID-92A2A02D-26E3-47BD-AF38-57D3227BA4FF[Using Java Modules to Build a Coherence Application]
 
-[source]
-----
---add-opens=java.base/java.util=ALL-UNNAMED
---add-opens=java.base/java.nio=ALL-UNNAMED
---add-exports=java.base/jdk.internal.ref=ALL-UNNAMED
---add-exports=java.management/sun.management=ALL-UNNAMED
---add-opens=java.base/java.lang.invoke=ALL-UNNAMED
---add-opens=java.base/java.lang=ALL-UNNAMED
-----
 
 To debug these types of issues, you can also include `--illegal-access=debug`  to provide
 additional details.
 
-See https://docs.oracle.com/en/java/javase/17/migrate/migrating-jdk-8-later-jdk-releases.html#GUID-7744EF96-5899-4FB2-B34E-86D49B2E89B6[Migrating from JDK 8 to Later JDK Releases]
+See: https://docs.oracle.com/en/java/javase/17/migrate/migrating-jdk-8-later-jdk-releases.html#GUID-7744EF96-5899-4FB2-B34E-86D49B2E89B6[Migrating from JDK 8 to Later JDK Releases]
 
 ---
 
