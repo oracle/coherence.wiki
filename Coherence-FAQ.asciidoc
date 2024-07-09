@@ -77,3 +77,10 @@ Sock Shop - a full-fledged microservices app with 6 services.  The demo comes in
 ToDo List - A simple ToDo application that demonstrated using various technologies and languages
 
 * https://github.com/coherence-community/todo-list-example
+
+---
+
+=== Question: Where can I find support lifetimes for Coherence Community Edition releases?
+
+*Answer*:
+Please see My Oracle Support (MOS) Note https://support.oracle.com/epmos/faces/SearchDocDisplay?_adf.ctrl-state=15rj1b4x1c_4&_afrLoop=129242580925564[2804780.1].
